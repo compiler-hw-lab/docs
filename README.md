@@ -20,7 +20,7 @@ The tasks and schedule may change. **All deadlines are at 15:00 (CEST).**
 |   0  | Hello        | 12.10.2026   | 22.10.2026 |    0   | https://gitlab.lrz.de/compiler-hw-lab/tasks/task0-hello | n/a |
 |   1  | MLIR         | 22.10.2026   | 19.11.2026 |   40   | https://gitlab.lrz.de/compiler-hw-lab/tasks/task1-compilers | [compilers.pdf](./slides/01-compilers.pdf) |
 |   2  | Drivers      | 19.11.2026   | 17.12.2026 |   40   | https://gitlab.lrz.de/compiler-hw-lab/tasks/task2-driver | [driver.pdf](./slides/02-driver.pdf) |
-|   3  | Accelerators | 17.12.2026   | 28.01.2027 |   40   |          | |
+|   3  | Accelerators | 17.12.2026   | 28.01.2027 | 40 + 5 bonus | https://gitlab.lrz.de/compiler-hw-lab/tasks/task3-accelerators | [accelerators.pdf](./slides/03-accelerators.pdf) |
 
 Note that:
 - 100% points lost if private tests detect cheating or we find a solution tries to game the system (modifying test scripts, etc.)
